@@ -8,7 +8,7 @@
 
 ## `.handle_quick_operation` 对事件执行快速操作
 
-关于事件的快速操作，见 [快速操作](../event/#快速操作)。
+关于事件的快速操作，见 [快速操作](../event/overview.md#快速操作)。
 
 ### 参数
 
@@ -25,4 +25,4 @@
 
 | 上一节 | 下一节 |
 | --- | --- |
-| [公开 API](public.md) | [事件概述](../event/README.md) |
+| [公开 API](public.md) | [事件概述](../event/overview.md) |

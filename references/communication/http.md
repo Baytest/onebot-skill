@@ -30,7 +30,7 @@ Content-Type: application/json
 > - 当使用 query 参数或 urlencoded 表单传递参数时，参数值必须进行 urlencode。
 > - 当使用 urlencoded 表单或 JSON 传递参数时，请求头中的 `Content-Type` 必须对应的为 `application/x-www-form-urlencoded` 或 `application/json`。
 
-上例中调用的 API（即 action）为 `send_private_msg`，其它 API 及它们的参数和响应内容，见 [API](../api/)。
+上例中调用的 API（即 action）为 `send_private_msg`，其它 API 及它们的参数和响应内容，见 [API](../api/overview.md)。
 
 ## 响应
 
@@ -80,4 +80,4 @@ Content-Type: application/json
 
 | 上一节 | 下一节 |
 | --- | --- |
-| [通信概述](README.md) | [HTTP POST](http-post.md) |
+| [通信概述](overview.md) | [HTTP POST](http-post.md) |

@@ -1,0 +1,7 @@
+interface:
+  display_name: "OneBot 11"
+  short_description: "OneBot 11 API and protocol reference"
+  default_prompt: "Use $onebot-11 to check a OneBot 11 API, event, message, or transport detail."
+
+policy:
+  allow_implicit_invocation: true
